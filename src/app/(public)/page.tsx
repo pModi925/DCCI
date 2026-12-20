@@ -168,7 +168,7 @@ export default async function HomePage() {
             backgroundPosition: '0 0, 18px 18px',
           }}
         />
-        <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:px-8 lg:py-20">
+        <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 pt-8 pb-12 sm:px-6 sm:pt-10 sm:pb-14 lg:grid-cols-12 lg:px-8 lg:pt-10 lg:pb-16">
           <div className="space-y-5 lg:col-span-7">
             <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-amber-400/30 bg-white/10 px-3.5 py-1.5 text-xs font-medium text-amber-200 backdrop-blur-xs">
               <Award className="h-4 w-4 shrink-0 text-[#F59E0B]" />
