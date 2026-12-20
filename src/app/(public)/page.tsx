@@ -169,13 +169,22 @@ export default async function HomePage() {
           }}
         />
         <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:px-8 lg:py-20">
-          <div className="space-y-6 lg:col-span-7">
+          <div className="space-y-5 lg:col-span-7">
             <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-amber-400/30 bg-white/10 px-3.5 py-1.5 text-xs font-medium text-amber-200 backdrop-blur-xs">
-              <Award className="h-4 w-4 text-[#F59E0B]" />
+              <Award className="h-4 w-4 shrink-0 text-[#F59E0B]" />
               <span>
                 Affiliated to FJCCI, Ranchi • Membership No.:{' '}
                 <strong className="text-white">{settings.affiliation_no}</strong>
               </span>
+            </div>
+
+            <div className="space-y-1">
+              <p className="text-lg font-extrabold uppercase tracking-wide text-amber-300 sm:text-2xl">
+                DEOGHAR CHAMBER OF COMMERCE &amp; INDUSTRIES (DCCI)
+              </p>
+              <p className="text-xs font-medium text-amber-100/90 sm:text-sm">
+                देवघर चैम्बर ऑफ कॉमर्स एंड इंडस्ट्रीज
+              </p>
             </div>
 
             <h1 className="text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">

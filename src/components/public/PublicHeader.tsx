@@ -6,7 +6,6 @@ import { usePathname } from 'next/navigation';
 import {
   Phone,
   Mail,
-  ShieldCheck,
   Menu,
   X,
   Award,
@@ -70,13 +69,6 @@ export function PublicHeader({
               <Mail className="h-3.5 w-3.5 text-[#D97706]" />
               <span>{settings.official_email}</span>
             </a>
-            <Link
-              href="/admin/login"
-              className="inline-flex items-center gap-1 rounded border border-amber-500/40 bg-[#0F2942] px-2.5 py-0.5 font-medium text-amber-200 transition-colors hover:bg-[#D97706] hover:text-white"
-            >
-              <ShieldCheck className="h-3.5 w-3.5" />
-              <span>Admin Login</span>
-            </Link>
           </div>
         </div>
       </div>
@@ -91,8 +83,8 @@ export function PublicHeader({
           >
             <DcciLogo className="h-11 w-11 shrink-0 sm:h-12 sm:w-12" />
             <div className="min-w-0">
-              <p className="truncate text-sm font-bold tracking-tight text-[#0F2942] sm:text-base">
-                Deoghar Chamber of Commerce &amp; Industries
+              <p className="text-sm font-bold uppercase leading-snug tracking-tight text-[#0F2942] sm:text-base">
+                DEOGHAR CHAMBER OF COMMERCE &amp; INDUSTRIES
               </p>
               <p className="truncate text-[11px] font-medium text-[#D97706] sm:text-xs">
                 देवघर चैम्बर ऑफ कॉमर्स एंड इंडस्ट्रीज • Est. Serving Santhal Pargana
