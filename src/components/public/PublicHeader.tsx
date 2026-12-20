@@ -75,15 +75,15 @@ export function PublicHeader({
 
       {/* Main Sticky Navbar */}
       <div className="border-b border-slate-200 bg-white/95 backdrop-blur-md">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6 lg:px-8">
           <Link
             href="/"
             className="flex min-w-0 items-center gap-3 focus:outline-none"
             onClick={() => setMobileOpen(false)}
           >
-            <DcciLogo className="h-11 w-11 shrink-0 sm:h-12 sm:w-12" />
+            <DcciLogo className="h-10 w-10 shrink-0 sm:h-11 sm:w-11" />
             <div className="min-w-0">
-              <p className="text-sm font-bold uppercase leading-snug tracking-tight text-[#0F2942] sm:text-base">
+              <p className="text-xs font-bold uppercase leading-snug tracking-tight text-[#0F2942] sm:text-sm xl:text-[15px]">
                 DEOGHAR CHAMBER OF COMMERCE &amp; INDUSTRIES
               </p>
               <p className="truncate text-[11px] font-medium text-[#D97706] sm:text-xs">
@@ -93,7 +93,10 @@ export function PublicHeader({
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden items-center gap-1 xl:flex" aria-label="Primary Navigation">
+          <nav
+            className="hidden shrink-0 items-center gap-0.5 xl:flex 2xl:gap-1"
+            aria-label="Primary Navigation"
+          >
             {NAV_LINKS.map((link) => {
               const active =
                 link.href === '/'
@@ -103,7 +106,7 @@ export function PublicHeader({
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
+                  className={`whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-medium transition-colors 2xl:px-3 2xl:text-sm ${
                     active
                       ? 'bg-[#0F2942] text-white'
                       : 'text-[#0F2942] hover:bg-slate-100 hover:text-[#D97706]'
@@ -115,7 +118,7 @@ export function PublicHeader({
             })}
             <Link
               href="/membership?tab=apply"
-              className="ml-2 inline-flex items-center gap-1.5 rounded-lg bg-[#D97706] px-3.5 py-2 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#B45309]"
+              className="ml-1.5 inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg bg-[#D97706] px-3.5 py-2 text-[13px] font-semibold text-white shadow-xs transition-colors hover:bg-[#B45309] 2xl:ml-2 2xl:text-sm"
             >
               <UserPlus className="h-4 w-4" />
               <span>Apply</span>

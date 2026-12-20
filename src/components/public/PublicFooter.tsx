@@ -23,8 +23,8 @@ export function PublicFooter({ settings }: { settings: SiteSettingsMap }) {
             <div className="flex items-center gap-3">
               <DcciLogo variant="dark" className="h-12 w-12 shrink-0" />
               <div>
-                <h2 className="text-base font-bold text-white">
-                  Deoghar Chamber of Commerce &amp; Industries
+                <h2 className="text-base font-bold uppercase tracking-tight text-white">
+                  DEOGHAR CHAMBER OF COMMERCE &amp; INDUSTRIES
                 </h2>
                 <p className="text-xs font-medium text-amber-400">
                   FJCCI Membership No.: {settings.affiliation_no}
@@ -137,7 +137,7 @@ export function PublicFooter({ settings }: { settings: SiteSettingsMap }) {
 
         <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-slate-400 sm:flex-row">
           <p>
-            © {new Date().getFullYear()} Deoghar Chamber of Commerce &amp; Industries (DCCI).
+            © {new Date().getFullYear()} DEOGHAR CHAMBER OF COMMERCE &amp; INDUSTRIES (DCCI).
             All rights reserved.
           </p>
           <div className="flex items-center gap-4">

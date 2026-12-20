@@ -156,7 +156,7 @@ export default async function HomePage() {
       </div>
 
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-[#091B2D] via-[#0F2942] to-[#163757] text-white">
+      <section className="relative flex items-center overflow-hidden bg-gradient-to-br from-[#091B2D] via-[#0F2942] to-[#163757] text-white lg:min-h-[calc(100svh-146px)]">
         {/* Subtle regional geometric backdrop */}
         <div
           aria-hidden="true"
@@ -168,8 +168,8 @@ export default async function HomePage() {
             backgroundPosition: '0 0, 18px 18px',
           }}
         />
-        <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 pt-8 pb-12 sm:px-6 sm:pt-10 sm:pb-14 lg:grid-cols-12 lg:px-8 lg:pt-10 lg:pb-16">
-          <div className="space-y-5 lg:col-span-7">
+        <div className="relative mx-auto grid w-full max-w-7xl items-center gap-8 px-4 pt-8 pb-12 sm:px-6 sm:pt-10 sm:pb-14 lg:grid-cols-12 lg:gap-10 lg:px-8 lg:py-12">
+          <div className="space-y-4 lg:col-span-7">
             <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-amber-400/30 bg-white/10 px-3.5 py-1.5 text-xs font-medium text-amber-200 backdrop-blur-xs">
               <Award className="h-4 w-4 shrink-0 text-[#F59E0B]" />
               <span>
@@ -179,8 +179,9 @@ export default async function HomePage() {
             </div>
 
             <div className="space-y-1">
-              <p className="text-lg font-extrabold uppercase tracking-wide text-amber-300 sm:text-2xl">
-                DEOGHAR CHAMBER OF COMMERCE &amp; INDUSTRIES (DCCI)
+              <p className="text-base font-extrabold uppercase tracking-wide text-amber-300 sm:text-xl">
+                DEOGHAR CHAMBER OF COMMERCE &amp; INDUSTRIES{' '}
+                <span className="whitespace-nowrap">(DCCI)</span>
               </p>
               <p className="text-xs font-medium text-amber-100/90 sm:text-sm">
                 देवघर चैम्बर ऑफ कॉमर्स एंड इंडस्ट्रीज
@@ -273,7 +274,7 @@ export default async function HomePage() {
       </section>
 
       {/* About DCCI + Mission & Vision */}
-      <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-14">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
           <div className="space-y-4 lg:col-span-6">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-[#B45309]">
@@ -330,7 +331,7 @@ export default async function HomePage() {
       </section>
 
       {/* Latest Notices & Circulars + Leadership Messages */}
-      <section className="border-y border-slate-200 bg-white py-14">
+      <section className="border-y border-slate-200 bg-white py-12 lg:py-14">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-12">
             {/* Latest Notices Feed */}
@@ -475,7 +476,7 @@ export default async function HomePage() {
       </section>
 
       {/* Core Business Services Grid */}
-      <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-14">
         <div className="max-w-2xl">
           <span className="text-xs font-bold uppercase tracking-wider text-[#D97706]">
             Member Value &amp; Mandate
