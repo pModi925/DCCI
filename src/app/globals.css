@@ -1,26 +1,44 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-navy-950: #091B2D;
+  --color-navy-900: #0F2942;
+  --color-navy-800: #163757;
+  --color-navy-700: #1E4973;
+  --color-gold-600: #B45309;
+  --color-gold-500: #D97706;
+  --color-gold-400: #F59E0B;
+  --color-gold-100: #FEF3C7;
+  --color-slate-body: #475569;
+  --color-offwhite: #F8FAFC;
+  --font-sans: var(--font-inter), var(--font-devanagari), system-ui, -apple-system, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #F8FAFC;
+  color: #475569;
+  font-family: var(--font-inter), var(--font-devanagari), system-ui, -apple-system, sans-serif;
+}
+
+@keyframes ticker-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-ticker {
+  display: inline-flex;
+  white-space: nowrap;
+  animation: ticker-scroll 38s linear infinite;
+}
+
+.animate-ticker:hover {
+  animation-play-state: paused;
 }
