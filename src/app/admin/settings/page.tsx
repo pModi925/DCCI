@@ -1,4 +1,5 @@
 import React from 'react';
+import { AdminGate } from '@/components/admin/AdminGate';
 import { getLeadership, getSiteSettings } from '@/lib/data-service';
 import { SettingsManagerClient } from '@/components/admin/SettingsManagerClient';
 
@@ -11,9 +12,11 @@ export default async function AdminSettingsPage() {
   ]);
 
   return (
-    <SettingsManagerClient
-      initialSettings={settings}
-      initialLeadership={leadership}
-    />
+    <AdminGate>
+      <SettingsManagerClient
+        initialSettings={settings}
+        initialLeadership={leadership}
+      />
+    </AdminGate>
   );
 }
